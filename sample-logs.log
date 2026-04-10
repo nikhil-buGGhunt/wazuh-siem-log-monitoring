@@ -1,0 +1,8 @@
+Jan 10 10:15:32 INFO User login successful: user=nikhil
+Jan 10 10:16:10 WARNING Failed login attempt: user=admin
+Jan 10 10:16:15 WARNING Failed login attempt: user=admin
+Jan 10 10:16:20 WARNING Failed login attempt: user=admin
+Jan 10 10:17:05 ALERT Multiple failed login attempts detected
+Jan 10 10:18:22 INFO File accessed: /etc/passwd
+Jan 10 10:19:45 ALERT Suspicious activity: Possible brute force attack
+Jan 10 10:20:10 INFO User logout: user=nikhil
